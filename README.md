@@ -70,15 +70,15 @@
 
 ## ꫂ❀ 𝐈𝐧𝐭𝐞𝐫𝐞𝐬𝐭𝐬  ݁˚.⋆ ᨒ↟ 𖠰 ˚⊹ ݁⭒˚.⋆˖ (will add more)
 
-𝑮𝒂𝒎𝒆𝒔 - Total War: Warhammer 3, Warhammer 40K, Warframe, Undertale, Monster Prom, The Witcher 3, Skyrim: The Elder Scrolls V, Alice: Madness Returns, Age of Wonders 4, Cult of The Lamb, WAKFU, Mortal Kombat SNES, Mortal Kombat 11, Ponytown, The Freak Circus, Mushroom Oasis
+𝑮𝒂𝒎𝒆𝒔 - Total War: Warhammer 3, Warhammer 40K, Warframe, Undertale, Monster Prom, The Witcher 3, Skyrim: The Elder Scrolls V, Alice: Madness Returns, Age of Wonders 4, Cult of The Lamb, WAKFU, Mortal Kombat SNES, Mortal Kombat 11, Ponytown, The Freak Circus, Mushroom Oasis, Doki Doki Literature Club
 
 𝑴𝒐𝒗𝒊𝒆𝒔 - Pearl, Obsession, The Ritual, Lord of The Rings, The Mummy, Scream, Spirited Away, Princess Mononoke, My Neighbor Totoro, Howl's Moving Castle, Legend of The Guardians: Owls of Ga'Hoole, The Bad Guys, Puss In Boots: The Last Wish, Predator, Alien
 
-𝑺𝒉𝒐𝒘𝒔 - Arcane, Wednesday, Hazbin Hotel & Helluva Boss, My Hero Academia, Chilling Adventures of Sabrina (Netflix ver.), The Owl House, My Little Pony: Friendship is Magic
+𝑺𝒉𝒐𝒘𝒔 - Arcane, Wednesday, Hazbin Hotel & Helluva Boss, My Hero Academia, Chilling Adventures of Sabrina (Netflix ver.), The Owl House, My Little Pony: Friendship is Magic, Fionna & Cake
 
-𝑲𝒊𝒏 𝑪𝒉𝒂𝒓𝒂𝒄𝒕𝒆𝒓𝒔 - Diane Foxington (The Bad Guys), Ochaco Uraraka (MHA), Sayori (DDLC), Maki Zenin (JJK), Princess Mononoke (Princess Mononoke), Alice Liddell (Alice: Madness Returns), My Melody (Sanrio), Fluttershy (MLP), Octavia (Helluva Boss), The Lamb (Cult Of The Lamb)
+𝑲𝒊𝒏 𝑪𝒉𝒂𝒓𝒂𝒄𝒕𝒆𝒓𝒔 - Diane Foxington (The Bad Guys), Ochaco Uraraka (MHA), Sayori (DDLC), Princess Mononoke (Princess Mononoke), Alice Liddell (Alice: Madness Returns), My Melody (Sanrio), Fluttershy (MLP), Octavia (Helluva Boss), The Lamb (Cult Of The Lamb)
 
-𝑶𝒕𝒉𝒆𝒓 - talking about nature, animals, biology, anything regarding spirituality (not religion. Those r two different things), listening to my friends yap
+𝑶𝒕𝒉𝒆𝒓 - talking about equal interests, for example shows, movies or games we both play
 
 ## .˚˖𓍢ִ໋❀ ˖𝐁𝐨𝐮𝐧𝐝𝐚𝐫𝐢𝐞𝐬/𝐖𝐡𝐚𝐭 𝐍𝐎𝐓 𝐭𝐨 𝐝𝐨 𝐰𝐢𝐭𝐡 𝐦𝐞 ! ༉‧₊˚.
 
@@ -88,7 +88,7 @@ Do not sexualize any of my OCs or/and me. I do not do/say anything for anyone's 
 
 Please do not take inspo off of my characters, unless its NOT obvious at all. Like, literally unrecognizeable, then go ahead, as long as nobody can tell u took inspo.
 
-Please do not talk to me abt politics. I prefer to stay out of it. I don't like the system, never did and never will.
+Please do not talk to me abt politics. I prefer to stay out of it. I don't like the system, never did and never will. 
 
 Do not copy any skins I make on any games please, and do not draw my skins or OCs without my permission. 
 
