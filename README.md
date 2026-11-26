@@ -1,4 +1,4 @@
-#  <p align="center"> .𖥔 ݁✶ ⭑˖ִ ࣪⚝₊ ⊹˚  𝐖𝐞𝐥𝐜𝐨𝐦𝐞, 𝐈 𝐠𝐮𝐞𝐬𝐬. —๋࣭ ⭑⊹₊๋࣭ ⭑ 𖤓 ⋆
+#  <p align="center"> .𖥔 ݁✶ ˖ִ ࣪₊ 𝑾𝒆𝒍𝒄𝒐𝒎𝒆 ⊹˚ ₊๋࣭  𖤓 ⋆
 #  <p align="center">꧁⎝ 𓆩༺✧༻𓆪 ⎠꧂
 <p align="center">
 <img src="demo.gif" alt="animated" />
@@ -37,13 +37,15 @@
 <img src="demo.gif" alt="animated" />
 <img width="250" height="250" alt="giphy"src="https://media.tenor.com/bsZ7yYosGu4AAAAi/chiaralbart-hands-up.gif"/p>
 
-𝑵𝒂𝒎𝒆 - Phoenix (preferred), Mel (I introduced myself to most ppl as this)
+𝑵𝒂𝒎𝒆 - Mel (I introduce myself to most ppl as this)
 
 𝑷𝒓𝒐𝒏𝒐𝒖𝒏𝒔 - She/Her
 
-𝑺𝒆𝒙𝒖𝒂𝒍𝒊𝒕𝒚 - Demi & Biromantic, Asexual  (in a happy relationship)
+𝑨𝒈𝒆 - 23
 
-𝑩𝒆𝒍𝒊𝒆𝒇 - Animist & Polytheist. I instictively follow the Universal Law of Divine Order, and see animals as family.
+𝑺𝒆𝒙𝒖𝒂𝒍𝒊𝒕𝒚 - Demiromantic Biromantic, Asexual  (in a happy relationship)
+
+𝑩𝒆𝒍𝒊𝒆𝒇 - Eclectic, I have my own personal belief system. I instictively follow the Universal Law of Divine Order, and see animals as family. I'm vegetarian, and I only consume animal products that come from spaces that are verified to treat their animals well. No, I will not try to force you to be like me... I have no interest in doing so, and I couldn't care less about whether or not YOU eat meat.
 
 𝑫𝑶𝑩  - 21 August
 
@@ -51,19 +53,19 @@
 
 𝑭𝒂𝒗 𝑪𝒐𝒍𝒐𝒓𝒔 - Black, Dark Red, Gold, Dark Blue, White, Orange, Purple, Silver
 
-𝑭𝒂𝒗 𝑨𝒏𝒊𝒎𝒂𝒍𝒔 - corvids, wolves ( and canines in general ), butterflies & moths, felines, owls, bats, dragons, phoenixes
+𝑭𝒂𝒗 𝑨𝒏𝒊𝒎𝒂𝒍𝒔 - corvids, wolves, felines, butterfly, moth, owl, bat, dragon, phoenix, rabbit, sheep, goat
 
 𝑺𝒑𝒊𝒓𝒊𝒕 𝑨𝒏𝒊𝒎𝒂𝒍/𝑨𝒏𝒊𝒎𝒂𝒍 𝑻𝒘𝒊𝒏 - unsure
 
 𝑭𝒂𝒗 𝑺𝒆𝒂𝒔𝒐𝒏 - Fall
 
-𝑭𝒂𝒗 𝑾𝒆𝒂𝒕𝒉𝒆𝒓 - Foggy and cold. 10 degrees in celsius is perfect for me.
+𝑭𝒂𝒗 𝑾𝒆𝒂𝒕𝒉𝒆𝒓 - Foggy and cold. 14 degrees in celsius is perfect for me.
 
 𝑴𝒚 𝑨𝒆𝒔𝒕𝒉𝒆𝒕𝒊𝒄𝒔 - Mix of Whimsigoth, Cottagecore & Bohemian
 
 𝑳𝒂𝒏𝒈𝒖𝒂𝒈𝒆𝒔 - english (best), german (fluent), polish (good at speaking, bad at reading & writing)
 
-𝑹𝒂𝒏𝒅𝒐𝒎 𝑭𝒂𝒄𝒕 𝒂𝒃𝒕 𝒎𝒆 -  1. I respect people of all nationalities, beliefs, identities etc as long as I get respected too, and as long as there's no harming other living beings involved!  2. I use XD and LMAO alot.  3. I suck at keeping up convos & comforting, so, likely to advise you to distract yourself from bad emotions.
+𝑹𝒂𝒏𝒅𝒐𝒎 𝑭𝒂𝒄𝒕 𝒂𝒃𝒕 𝒎𝒆 -  1. I respect people of all nationalities, beliefs, identities etc as long as I get respected too, and as long as there's no harming other living beings involved!  2. I use XD and LMAO alot.  3. I suck at keeping up convos & comforting, so, likely to advise you to distract yourself from bad emotions. 4. I have identity issues, so if I change aesthetics, profiles etc alot then don't be surprised lol
 
 
 ## ꫂ❀ 𝐈𝐧𝐭𝐞𝐫𝐞𝐬𝐭𝐬  ݁˚.⋆ ᨒ↟ 𖠰 ˚⊹ ݁⭒˚.⋆˖ (will add more)
@@ -74,9 +76,9 @@
 
 𝑺𝒉𝒐𝒘𝒔 - Arcane, Wednesday, Hazbin Hotel & Helluva Boss, My Hero Academia, Chilling Adventures of Sabrina (Netflix ver.), The Owl House, My Little Pony: Friendship is Magic
 
-𝑲𝒊𝒏 𝑪𝒉𝒂𝒓𝒂𝒄𝒕𝒆𝒓𝒔 - Diane Foxington (The Bad Guys), Ochaco Uraraka (MHA), Sayori (DDLC), Maki Zenin (JJK), Princess Mononoke (Princess Mononoke), Alice Liddell (Alice: Madness Returns), My Melody (Sanrio), Fluttershy (MLP), Loona (Helluva Boss), Octavia (Helluva Boss)
+𝑲𝒊𝒏 𝑪𝒉𝒂𝒓𝒂𝒄𝒕𝒆𝒓𝒔 - Diane Foxington (The Bad Guys), Ochaco Uraraka (MHA), Sayori (DDLC), Maki Zenin (JJK), Princess Mononoke (Princess Mononoke), Alice Liddell (Alice: Madness Returns), My Melody (Sanrio), Fluttershy (MLP), Octavia (Helluva Boss), The Lamb (Cult Of The Lamb)
 
-𝑶𝒕𝒉𝒆𝒓 - talking about nature, animals, biology, anything regarding spirituality (not religion. Those r two different things)
+𝑶𝒕𝒉𝒆𝒓 - talking about nature, animals, biology, anything regarding spirituality (not religion. Those r two different things), listening to my friends yap
 
 ## .˚˖𓍢ִ໋❀ ˖𝐁𝐨𝐮𝐧𝐝𝐚𝐫𝐢𝐞𝐬/𝐖𝐡𝐚𝐭 𝐍𝐎𝐓 𝐭𝐨 𝐝𝐨 𝐰𝐢𝐭𝐡 𝐦𝐞 ! ༉‧₊˚.
 
