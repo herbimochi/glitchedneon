@@ -1,5 +1,6 @@
-
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Caveat+Brush&size=54&duration=1&pause=99999999&color=FF10F0&center=true&vCenter=true&width=500&height=75&lines=WELCOME" alt="WELCOME" /></div>
+<div align="center">
+  <img src="./welcome.svg" alt="× WELCOME ×" />
+</div>
 
 <div align="center"><img src="./xoxo.svg" alt="✗♡✗♡" /></div>
 
