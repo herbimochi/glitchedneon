@@ -1,9 +1,7 @@
 
 <div align="center"><img src="https://readme-typing-svg.demolab.com?font=Caveat+Brush&size=54&duration=1&pause=99999999&color=FF10F0&center=true&vCenter=true&width=500&height=75&lines=WELCOME" alt="WELCOME" /></div>
 
-<div align="center">
-  <img src="./xoxo.gif" alt="✗♡✗♡" />
-</div>
+<div align="center"><img src="./xoxo.svg" alt="✗♡✗♡" /></div>
 
 <p align="center"><img src="demo.gif" alt="animated" /><img width="300" height="250" alt="giphy"src="https://media.tenor.com/tI-U4xlJpn4AAAAi/%D1%82%D0%B0%D0%BD%D0%B5%D1%86.gif" /p>
 
