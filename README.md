@@ -1,7 +1,9 @@
 
 <div align="center"><img src="https://readme-typing-svg.demolab.com?font=Caveat+Brush&size=54&duration=1&pause=99999999&color=FF10F0&center=true&vCenter=true&width=500&height=75&lines=WELCOME" alt="WELCOME" /></div>
 
-<div align="center"><img src="./xoxo.svg" alt="✗♡✗♡" /></div>
+<div align="center">
+  <img src="./xoxo.gif" alt="✗♡✗♡" />
+</div>
 
 <p align="center"><img src="demo.gif" alt="animated" /><img width="300" height="250" alt="giphy"src="https://media.tenor.com/tI-U4xlJpn4AAAAi/%D1%82%D0%B0%D0%BD%D0%B5%D1%86.gif" /p>
 
@@ -128,24 +130,9 @@ You try telling other people how to live their lives, for example trying to talk
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Creepster&size=44&duration=1&pause=99999999&color=1E3A8A&center=true&vCenter=true&width=34&height=70&lines=%C3%97" alt="×" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Creepster&size=46&duration=1&pause=99999999&color=FF10F0&center=true&vCenter=true&width=42&height=70&lines=H" alt="H" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Creepster&size=46&duration=1&pause=99999999&color=BC13FE&center=true&vCenter=true&width=42&height=70&lines=A" alt="A" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Creepster&size=46&duration=1&pause=99999999&color=1E3A8A&center=true&vCenter=true&width=42&height=70&lines=H" alt="H" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Creepster&size=46&duration=1&pause=99999999&color=FF10F0&center=true&vCenter=true&width=42&height=70&lines=A" alt="A" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Creepster&size=46&duration=1&pause=99999999&color=BC13FE&center=true&vCenter=true&width=42&height=70&lines=H" alt="H" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Creepster&size=46&duration=1&pause=99999999&color=1E3A8A&center=true&vCenter=true&width=42&height=70&lines=A" alt="A" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Creepster&size=44&duration=1&pause=99999999&color=FF10F0&center=true&vCenter=true&width=34&height=70&lines=%C3%97" alt="×" />
-
+<div align="center">
+  <img src="./hahaha.svg" alt="× HAHAHA ×" />
 </div>
-
 
 
 ## <div align="center">ꫂ❀ 𝐈𝐧𝐭𝐞𝐫𝐞𝐬𝐭𝐬 ݁˚.⋆ ᨒ↟ 𖠰 ˚⊹ ݁⭒˚.⋆˖ (will add more)
