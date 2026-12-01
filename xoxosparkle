@@ -1,0 +1,14 @@
+<svg viewBox="0 0 460 65" width="460" height="65" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="jinxRainbow3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#BC13FE" />
+      <stop offset="20%" stop-color="#FF007F" />
+      <stop offset="45%" stop-color="#FF9900" />
+      <stop offset="70%" stop-color="#39FF14" />
+      <stop offset="100%" stop-color="#00F0FF" />
+    </linearGradient>
+  </defs>
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="url(#jinxRainbow3)" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="32" letter-spacing="3">
+    ★ ₓ ₒ ₓ ₒ ✦ ₓ ₒ ₓ ₒ ★
+  </text>
+</svg>
