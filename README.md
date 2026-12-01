@@ -171,11 +171,7 @@ You try telling other people how to live their lives, for example trying to talk
 𝑶𝒕𝒉𝒆𝒓 - talking about equal interests, for example shows, movies or games we both play
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Creepster&size=48&duration=1&pause=99999999&color=FF10F0&center=true&vCenter=true&width=44&height=70&lines=B" alt="B" />
-  <img src="https://readme-typing-svg.demolab.com?font=Creepster&size=48&duration=1&pause=99999999&color=00F0FF&center=true&vCenter=true&width=44&height=70&lines=A" alt="A" />
-  <img src="https://readme-typing-svg.demolab.com?font=Creepster&size=48&duration=1&pause=99999999&color=FFE600&center=true&vCenter=true&width=46&height=70&lines=N" alt="N" />
-  <img src="https://readme-typing-svg.demolab.com?font=Creepster&size=48&duration=1&pause=99999999&color=39FF14&center=true&vCenter=true&width=44&height=70&lines=G" alt="G" />
-  <img src="https://readme-typing-svg.demolab.com?font=Creepster&size=52&duration=1&pause=99999999&color=BC13FE&center=true&vCenter=true&width=32&height=70&lines=!" alt="!" />
+  <img src="./bang.svg" alt="BANG!" />
 </div>
 
 ## <div align="center">.˚˖𓍢ִ໋❀ ˖𝐁𝐨𝐮𝐧𝐝𝐚𝐫𝐢𝐞𝐬/𝐖𝐡𝐚𝐭 𝐍𝐎𝐓 𝐭𝐨 𝐝𝐨 𝐰𝐢𝐭𝐡 𝐦𝐞 ! ༉‧₊˚.
