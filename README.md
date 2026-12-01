@@ -195,6 +195,4 @@ if you have any questions regarding my boundaries, feel free to ask me!
 ### ᨒ↟ 𖠰˖𓍢ִ🌿༄˖.🍃.ᨒ↟ 𖠰˖𓍢ִ🌿༄˖.🍃 ᨒ↟ 𖠰 𓍢🌿༄.🍃.ೃ࿔･.ᨒ↟ 𖠰˖𓍢ִ໋`🌿༄˖.🍃.ೃ࿔:･ ݁ ᨒ↟ 𖠰˖🌿༄˖.🍃.ೃ
 
 
-# <div align="center">
-  <img src="./end-intro.svg" alt="𐔌 End of Introduction! Thank you for reading. ₊˚⊹" />
-</div>
+# <div align="center"><img src="./end-intro.svg" alt="𐔌 × END OF INTRODUCTION! × THANK YOU FOR READING. × ₊˚⊹" /></div>
