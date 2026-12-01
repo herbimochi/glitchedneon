@@ -1,0 +1,12 @@
+<svg viewBox="0 0 240 65" width="240" height="65" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="greenTealGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#39FF14" />
+      <stop offset="50%" stop-color="#00FFA3" />
+      <stop offset="100%" stop-color="#00F5D4" />
+    </linearGradient>
+  </defs>
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="url(#greenTealGrad)" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="38" font-weight="bold" letter-spacing="3">
+    &gt;⩊&lt;
+  </text>
+</svg>
