@@ -1,0 +1,15 @@
+<svg viewBox="0 0 760 75" width="760" height="75" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="endRainbow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF10F0" />
+      <stop offset="20%" stop-color="#FF5E00" />
+      <stop offset="40%" stop-color="#FFE600" />
+      <stop offset="60%" stop-color="#39FF14" />
+      <stop offset="80%" stop-color="#00F0FF" />
+      <stop offset="100%" stop-color="#BC13FE" />
+    </linearGradient>
+  </defs>
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="url(#endRainbow)" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" letter-spacing="1.5">
+    𐔌 𝐄𝐧𝐝 𝐨𝐟 𝐈𝐧𝐭𝐫𝐨𝐝𝐮𝐜𝐭𝐢𝐨𝐧! 𝐓𝐡𝐚𝐧𝐤 𝐲𝐨𝐮 𝐟𝐨𝐫 𝐫𝐞𝐚𝐝𝐢𝐧𝐠. ₊˚⊹
+  </text>
+</svg>
