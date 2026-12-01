@@ -44,19 +44,19 @@
 
 𝑵𝒂𝒎𝒆 - Mel (I introduce myself to most ppl as this)
 
-𝑷𝒓𝒐𝒏𝒐𝒖𝒏𝒔 - She/Her
+𝑷𝒓𝒐𝒏𝒐𝒖𝒏𝒔 & 𝑮𝒆𝒏𝒅𝒆𝒓 - She/Her, Tomboy (a masculine-representing woman) look it up if you don't know what it is.
 
 𝑨𝒈𝒆 - 23
 
-𝑺𝒆𝒙𝒖𝒂𝒍𝒊𝒕𝒚 - Demiromantic Biromantic, Asexual  (in a happy relationship)
+𝑺𝒆𝒙𝒖𝒂𝒍𝒊𝒕𝒚 - Demiromantic-Biromantic, Demisexual  (in a happy relationship)
 
-𝑩𝒆𝒍𝒊𝒆𝒇 - Eclectic, I have my own personal belief system. I instictively follow the Universal Law of Divine Order, and see animals as family. I'm vegetarian, and I only consume animal products that come from spaces that are verified to treat their animals well. No, I will not try to force you to be like me... I have no interest in doing so, and I couldn't care less about whether or not YOU eat meat.
+𝑩𝒆𝒍𝒊𝒆𝒇 - Eclectic, I have my own personal belief system. I instictively follow the Universal Law of Divine Order, and see animals as family. I'm 95% vegetarian who occasionally eats chicken and I only consume animal products that come from spaces that are verified to treat their animals well. No, I will not try to force you to be like me... I have no interest in doing so, you do you.
 
 𝑫𝑶𝑩  - 21 August
 
 𝑹𝒂𝒄𝒆 - Mixed Slavic (idek why that's important to some ppl but whatev)
 
-𝑭𝒂𝒗 𝑪𝒐𝒍𝒐𝒓𝒔 - Black, Dark Red, Gold, Dark Blue, White, Orange, Purple, Silver
+𝑭𝒂𝒗 𝑪𝒐𝒍𝒐𝒓𝒔 - Black, Dark Red, Gold, Dark Blue, White, Orange, Purple, Silver, Pink, Green, Teal & Cyan...almost all.
 
 𝑭𝒂𝒗 𝑨𝒏𝒊𝒎𝒂𝒍𝒔 - corvids, wolves, felines, butterfly, moth, owl, bat, dragon, phoenix, rabbit, sheep, goat
 
@@ -72,6 +72,16 @@
 
 𝑹𝒂𝒏𝒅𝒐𝒎 𝑭𝒂𝒄𝒕 𝒂𝒃𝒕 𝒎𝒆 -  1. I respect people of all nationalities, beliefs, identities etc as long as I get respected too, and as long as there's no harming other living beings involved!  2. I use XD and LMAO alot.  3. I suck at keeping up convos & comforting, so, likely to advise you to distract yourself from bad emotions. 4. I have identity issues, so if I change aesthetics, profiles etc alot then don't be surprised lol
 
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Creepster&size=44&duration=1&pause=99999999&color=1E3A8A&center=true&vCenter=true&width=34&height=70&lines=%C3%97" alt="×" />
+  <img src="https://readme-typing-svg.demolab.com?font=Creepster&size=46&duration=1&pause=99999999&color=FF10F0&center=true&vCenter=true&width=42&height=70&lines=H" alt="H" />
+  <img src="https://readme-typing-svg.demolab.com?font=Creepster&size=46&duration=1&pause=99999999&color=BC13FE&center=true&vCenter=true&width=42&height=70&lines=A" alt="A" />
+  <img src="https://readme-typing-svg.demolab.com?font=Creepster&size=46&duration=1&pause=99999999&color=1E3A8A&center=true&vCenter=true&width=42&height=70&lines=H" alt="H" />
+  <img src="https://readme-typing-svg.demolab.com?font=Creepster&size=46&duration=1&pause=99999999&color=FF10F0&center=true&vCenter=true&width=42&height=70&lines=A" alt="A" />
+  <img src="https://readme-typing-svg.demolab.com?font=Creepster&size=46&duration=1&pause=99999999&color=BC13FE&center=true&vCenter=true&width=42&height=70&lines=H" alt="H" />
+  <img src="https://readme-typing-svg.demolab.com?font=Creepster&size=46&duration=1&pause=99999999&color=1E3A8A&center=true&vCenter=true&width=42&height=70&lines=A" alt="A" />
+  <img src="https://readme-typing-svg.demolab.com?font=Creepster&size=44&duration=1&pause=99999999&color=FF10F0&center=true&vCenter=true&width=34&height=70&lines=%C3%97" alt="×" />
+</div>
 
 ## ꫂ❀ 𝐈𝐧𝐭𝐞𝐫𝐞𝐬𝐭𝐬  ݁˚.⋆ ᨒ↟ 𖠰 ˚⊹ ݁⭒˚.⋆˖ (will add more)
 
@@ -81,7 +91,7 @@
 
 𝑺𝒉𝒐𝒘𝒔 - Arcane, Wednesday, Hazbin Hotel & Helluva Boss, My Hero Academia, Chilling Adventures of Sabrina (Netflix ver.), The Owl House, My Little Pony: Friendship is Magic, Fionna & Cake
 
-𝑲𝒊𝒏 𝑪𝒉𝒂𝒓𝒂𝒄𝒕𝒆𝒓𝒔 - Diane Foxington (The Bad Guys), Ochaco Uraraka (MHA), Sayori (DDLC), Princess Mononoke (Princess Mononoke), Alice Liddell (Alice: Madness Returns), My Melody (Sanrio), Fluttershy (MLP), Octavia (Helluva Boss), The Lamb (Cult Of The Lamb)
+𝑲𝒊𝒏 𝑪𝒉𝒂𝒓𝒂𝒄𝒕𝒆𝒓𝒔 - Diane Foxington (The Bad Guys), Ochaco Uraraka (MHA), Sayori (DDLC), Jinx (Arcane ver.), Harleen Quinzel (DC), Princess Mononoke (Princess Mononoke), Alice Liddell (Alice: Madness Returns), My Melody (Sanrio), Fluttershy (MLP), Octavia (Helluva Boss), The Lamb (Cult Of The Lamb)
 
 𝑶𝒕𝒉𝒆𝒓 - talking about equal interests, for example shows, movies or games we both play
 
