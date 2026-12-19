@@ -1,14 +1,102 @@
-<svg viewBox="0 0 460 65" width="460" height="65" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 520 105" width="520" height="105" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="jinxRainbow3" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#BC13FE" />
-      <stop offset="20%" stop-color="#FF007F" />
-      <stop offset="45%" stop-color="#FF9900" />
-      <stop offset="70%" stop-color="#39FF14" />
-      <stop offset="100%" stop-color="#00F0FF" />
-    </linearGradient>
+    <style>
+      
+      @keyframes drift {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4px); }
+      }
+      @keyframes softGlow {
+        0%, 100% { filter: drop-shadow(0 0 3px rgba(255, 183, 213, 0.55)); }
+        50% { filter: drop-shadow(0 0 7px rgba(255, 133, 179, 0.85)); }
+      }
+      @keyframes petalTwinkle {
+        0%, 100% { opacity: 0.7; transform: scale(0.92); }
+        50% { opacity: 1; transform: scale(1.12); }
+      }
+      .divider-wrap {
+        animation: drift 3.4s ease-in-out infinite, softGlow 2.8s ease-in-out infinite;
+        transform-origin: center;
+      }
+      .text-outer {
+        font-family: 'Fredoka', 'Comic Sans MS', cursive, sans-serif;
+        font-size: 36px;
+        font-weight: 700;
+        letter-spacing: 4px;
+        fill: #FFB7D5;
+        stroke: #FFB7D5;
+        stroke-width: 14px;
+        stroke-linejoin: round;
+        stroke-linecap: round;
+      }
+      .text-mid {
+        font-family: 'Fredoka', 'Comic Sans MS', cursive, sans-serif;
+        font-size: 36px;
+        font-weight: 700;
+        letter-spacing: 4px;
+        fill: #FF85B3;
+        stroke: #FF85B3;
+        stroke-width: 6px;
+        stroke-linejoin: round;
+        stroke-linecap: round;
+      }
+      .text-front {
+        font-family: 'Fredoka', 'Comic Sans MS', cursive, sans-serif;
+        font-size: 36px;
+        font-weight: 700;
+        letter-spacing: 4px;
+        fill: #FFFFFF;
+      }
+      .charm-a {
+        animation: petalTwinkle 2.2s ease-in-out infinite;
+        transform-origin: 48px 54px;
+      }
+      .charm-b {
+        animation: petalTwinkle 2.2s ease-in-out infinite 0.55s;
+        transform-origin: 260px 54px;
+      }
+      .charm-c {
+        animation: petalTwinkle 2.2s ease-in-out infinite 1.1s;
+        transform-origin: 472px 54px;
+      }
+    </style>
   </defs>
-  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="url(#jinxRainbow3)" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="32" letter-spacing="3">
-    ★ ₓ ₒ ₓ ₒ ✦ ₓ ₒ ₓ ₒ ★
-  </text>
+
+  <g class="divider-wrap">
+    
+    <g class="charm-a" transform="translate(48, 54)">
+      <circle cx="0" cy="-12" r="7" fill="#FFB7D5" stroke="#FF85B3" stroke-width="2.2" />
+      <circle cx="11.4" cy="-3.7" r="7" fill="#FFB7D5" stroke="#FF85B3" stroke-width="2.2" />
+      <circle cx="7.1" cy="9.7" r="7" fill="#FFB7D5" stroke="#FF85B3" stroke-width="2.2" />
+      <circle cx="-7.1" cy="9.7" r="7" fill="#FFB7D5" stroke="#FF85B3" stroke-width="2.2" />
+      <circle cx="-11.4" cy="-3.7" r="7" fill="#FFB7D5" stroke="#FF85B3" stroke-width="2.2" />
+      <circle cx="0" cy="0" r="6" fill="#FFFFFF" stroke="#FF85B3" stroke-width="2" />
+    </g>
+
+    
+    <g class="charm-b" transform="translate(260, 56)">
+      <path d="M 0,14 C -2,12 -18,1 -18,-9 C -18,-16 -12,-21 -6,-21 C -2,-21 0,-18 0,-16 C 0,-18 2,-21 6,-21 C 12,-21 18,-16 18,-9 C 18,1 2,12 0,14 Z" fill="#FFFFFF" stroke="#FF85B3" stroke-width="5" stroke-linejoin="round" />
+      <path d="M 0,14 C -2,12 -18,1 -18,-9 C -18,-16 -12,-21 -6,-21 C -2,-21 0,-18 0,-16 C 0,-18 2,-21 6,-21 C 12,-21 18,-16 18,-9 C 18,1 2,12 0,14 Z" fill="#FFFFFF" stroke="#FFB7D5" stroke-width="10" stroke-linejoin="round" opacity="0.55" />
+      <path d="M 0,14 C -2,12 -18,1 -18,-9 C -18,-16 -12,-21 -6,-21 C -2,-21 0,-18 0,-16 C 0,-18 2,-21 6,-21 C 12,-21 18,-16 18,-9 C 18,1 2,12 0,14 Z" fill="#FFFFFF" />
+    </g>
+
+    
+    <g class="charm-c" transform="translate(472, 54)">
+      <circle cx="0" cy="-12" r="7" fill="#FFB7D5" stroke="#FF85B3" stroke-width="2.2" />
+      <circle cx="11.4" cy="-3.7" r="7" fill="#FFB7D5" stroke="#FF85B3" stroke-width="2.2" />
+      <circle cx="7.1" cy="9.7" r="7" fill="#FFB7D5" stroke="#FF85B3" stroke-width="2.2" />
+      <circle cx="-7.1" cy="9.7" r="7" fill="#FFB7D5" stroke="#FF85B3" stroke-width="2.2" />
+      <circle cx="-11.4" cy="-3.7" r="7" fill="#FFB7D5" stroke="#FF85B3" stroke-width="2.2" />
+      <circle cx="0" cy="0" r="6" fill="#FFFFFF" stroke="#FF85B3" stroke-width="2" />
+    </g>
+
+    
+    <text x="154" y="56" dominant-baseline="middle" text-anchor="middle" class="text-outer">ₓ ₒ ₓ ₒ</text>
+    <text x="154" y="56" dominant-baseline="middle" text-anchor="middle" class="text-mid">ₓ ₒ ₓ ₒ</text>
+    <text x="154" y="56" dominant-baseline="middle" text-anchor="middle" class="text-front">ₓ ₒ ₓ ₒ</text>
+
+    <text x="366" y="56" dominant-baseline="middle" text-anchor="middle" class="text-outer">ₓ ₒ ₓ ₒ</text>
+    <text x="366" y="56" dominant-baseline="middle" text-anchor="middle" class="text-mid">ₓ ₒ ₓ ₒ</text>
+    <text x="366" y="56" dominant-baseline="middle" text-anchor="middle" class="text-front">ₓ ₒ ₓ ₒ</text>
+  </g>
 </svg>
