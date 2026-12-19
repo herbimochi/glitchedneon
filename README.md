@@ -4,9 +4,7 @@
 
 <div align="center"><img src="./xoxo.svg" alt="✗♡✗♡" /></div>
 
-<p align="center">
-  <img src="https://media.giphy.com/media/kxkr6l3V7hTnoLf5vt/giphy.gif" alt="giphy" width="300" height="300" />
-</p>
+
 
 <div align="center">
 
