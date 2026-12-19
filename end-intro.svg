@@ -1,19 +1,107 @@
-<svg viewBox="0 0 920 175" width="920" height="175" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 960 220" width="960" height="220" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="movingRainbowStroke" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="920" y2="0">
-      <stop offset="0%" stop-color="#FF10F0" />
-      <stop offset="16%" stop-color="#FF5E00" />
-      <stop offset="33%" stop-color="#FFE600" />
-      <stop offset="50%" stop-color="#39FF14" />
-      <stop offset="66%" stop-color="#00F0FF" />
-      <stop offset="83%" stop-color="#BC13FE" />
-      <stop offset="100%" stop-color="#FF10F0" />
-      <animateTransform attributeName="gradientTransform" type="rotate" from="0 460 87" to="360 460 87" dur="3s" repeatCount="indefinite" />
-    </linearGradient>
+    <style>
+      
+      @keyframes outroFloat {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4px); }
+      }
+      @keyframes outroGlow {
+        0%, 100% { filter: drop-shadow(0 0 3px rgba(255, 183, 213, 0.55)); }
+        50% { filter: drop-shadow(0 0 8px rgba(255, 133, 179, 0.85)); }
+      }
+      @keyframes charmTwinkle {
+        0%, 100% { opacity: 0.5; transform: scale(0.88); }
+        50% { opacity: 1; transform: scale(1.18); }
+      }
+      .outro-wrap {
+        animation: outroFloat 3.6s ease-in-out infinite, outroGlow 2.9s ease-in-out infinite;
+        transform-origin: center;
+      }
+      .line-outer {
+        font-family: 'Fredoka', 'Comic Sans MS', cursive, sans-serif;
+        font-weight: 700;
+        text-anchor: middle;
+        letter-spacing: 2px;
+        fill: #FFB7D5;
+        stroke: #FFB7D5;
+        stroke-width: 16px;
+        stroke-linejoin: round;
+        stroke-linecap: round;
+      }
+      .line-mid {
+        font-family: 'Fredoka', 'Comic Sans MS', cursive, sans-serif;
+        font-weight: 700;
+        text-anchor: middle;
+        letter-spacing: 2px;
+        fill: #FF85B3;
+        stroke: #FF85B3;
+        stroke-width: 7px;
+        stroke-linejoin: round;
+        stroke-linecap: round;
+      }
+      .line-front {
+        font-family: 'Fredoka', 'Comic Sans MS', cursive, sans-serif;
+        font-weight: 700;
+        text-anchor: middle;
+        letter-spacing: 2px;
+        fill: #FFFFFF;
+      }
+      .sparkle-tl { animation: charmTwinkle 2.1s ease-in-out infinite; transform-origin: 92px 42px; }
+      .sparkle-tr { animation: charmTwinkle 2.4s ease-in-out infinite 0.5s; transform-origin: 868px 46px; }
+      .sparkle-bl { animation: charmTwinkle 2.2s ease-in-out infinite 0.9s; transform-origin: 120px 176px; }
+      .sparkle-br { animation: charmTwinkle 1.9s ease-in-out infinite 1.2s; transform-origin: 842px 174px; }
+    </style>
   </defs>
 
-  <g fill="#000000" stroke="url(#movingRainbowStroke)" stroke-width="3" font-family="&#39;Impact&#39;, &#39;Arial Black&#39;, sans-serif" font-weight="900" text-anchor="middle" letter-spacing="2">
-    <text x="460" y="68" font-size="44">𐔌 × END OF INTRODUCTION! ×</text>
-    <text x="460" y="132" font-size="40">× THANK YOU FOR READING. × ₊˚⊹</text>
+  <g class="outro-wrap">
+    
+    <path d="M 480,14 C 471,5 463,18 471,22 C 463,26 471,38 480,29 C 489,38 497,26 489,22 C 497,18 489,5 480,14 Z" fill="#FF85B3" stroke="#FFFFFF" stroke-width="1.6" />
+    <circle cx="480" cy="22" r="2.8" fill="#FFFFFF" />
+
+    
+    <text x="480" y="92" font-size="44" class="line-outer">𐔌 × END OF INTRODUCTION! ×</text>
+    <text x="480" y="164" font-size="40" class="line-outer">× THANK YOU FOR READING. × ₊˚⊹</text>
+
+    
+    <text x="480" y="92" font-size="44" class="line-mid">𐔌 × END OF INTRODUCTION! ×</text>
+    <text x="480" y="164" font-size="40" class="line-mid">× THANK YOU FOR READING. × ₊˚⊹</text>
+
+    
+    <text x="480" y="92" font-size="44" class="line-front">𐔌 × END OF INTRODUCTION! ×</text>
+    <text x="480" y="164" font-size="40" class="line-front">× THANK YOU FOR READING. × ₊˚⊹</text>
+
+    
+    <g transform="translate(64, 128)">
+      <circle cx="0" cy="-10" r="6" fill="#FFB7D5" stroke="#FF85B3" stroke-width="2" />
+      <circle cx="9.5" cy="-3.1" r="6" fill="#FFB7D5" stroke="#FF85B3" stroke-width="2" />
+      <circle cx="5.9" cy="8.1" r="6" fill="#FFB7D5" stroke="#FF85B3" stroke-width="2" />
+      <circle cx="-5.9" cy="8.1" r="6" fill="#FFB7D5" stroke="#FF85B3" stroke-width="2" />
+      <circle cx="-9.5" cy="-3.1" r="6" fill="#FFB7D5" stroke="#FF85B3" stroke-width="2" />
+      <circle cx="0" cy="0" r="4.8" fill="#FFFFFF" stroke="#FF85B3" stroke-width="1.8" />
+    </g>
+    <g transform="translate(896, 128)">
+      <circle cx="0" cy="-10" r="6" fill="#FFB7D5" stroke="#FF85B3" stroke-width="2" />
+      <circle cx="9.5" cy="-3.1" r="6" fill="#FFB7D5" stroke="#FF85B3" stroke-width="2" />
+      <circle cx="5.9" cy="8.1" r="6" fill="#FFB7D5" stroke="#FF85B3" stroke-width="2" />
+      <circle cx="-5.9" cy="8.1" r="6" fill="#FFB7D5" stroke="#FF85B3" stroke-width="2" />
+      <circle cx="-9.5" cy="-3.1" r="6" fill="#FFB7D5" stroke="#FF85B3" stroke-width="2" />
+      <circle cx="0" cy="0" r="4.8" fill="#FFFFFF" stroke="#FF85B3" stroke-width="1.8" />
+    </g>
+
+    
+    <g class="sparkle-tl">
+      <path d="M 92,32 Q 92,42 102,42 Q 92,42 92,52 Q 92,42 82,42 Q 92,42 92,32 Z" fill="#FF85B3" />
+    </g>
+    <g class="sparkle-tr">
+      <path d="M 868,36 Q 868,46 878,46 Q 868,46 868,56 Q 868,46 858,46 Q 868,46 868,36 Z" fill="#FFB7D5" />
+    </g>
+    <g class="sparkle-bl">
+      <path d="M 120,168 Q 120,176 128,176 Q 120,176 120,184 Q 120,176 112,176 Q 120,176 120,168 Z" fill="#FFB7D5" />
+    </g>
+    <g class="sparkle-br">
+      <path d="M 842,166 Q 842,174 850,174 Q 842,174 842,182 Q 842,174 834,174 Q 842,174 842,166 Z" fill="#FF85B3" />
+    </g>
+    <path d="M 480,196 C 476,191 471,196 476,201 L 480,206 L 484,201 C 489,196 484,191 480,196 Z" fill="#FF85B3" />
   </g>
 </svg>
