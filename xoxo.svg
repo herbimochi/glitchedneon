@@ -1,13 +1,92 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 90" width="360" height="90">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 160" width="100%" height="100%">
   <defs>
-    <linearGradient id="xoxoRainbow" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ff10f0" />
-      <stop offset="20%" stop-color="#ff5e00" />
-      <stop offset="40%" stop-color="#ffe600" />
-      <stop offset="60%" stop-color="#39ff14" />
-      <stop offset="80%" stop-color="#00f0ff" />
-      <stop offset="100%" stop-color="#bc13fe" />
-    </linearGradient>
+    <style>
+      
+      @keyframes float {
+        0%, 100% { transform: translateY(0px) rotate(0deg); }
+        50% { transform: translateY(-4px) rotate(-0.5deg); }
+      }
+      @keyframes sparkle {
+        0%, 100% { opacity: 0.4; transform: scale(0.9); }
+        50% { opacity: 1; transform: scale(1.2); }
+      }
+      @keyframes pulse {
+        0%, 100% { filter: drop-shadow(0 0 4px rgba(255, 183, 213, 0.4)); }
+        50% { filter: drop-shadow(0 0 8px rgba(255, 183, 213, 0.8)); }
+      }
+      .container {
+        animation: float 3.5s ease-in-out infinite;
+        transform-origin: center;
+      }
+      .text-bg {
+        font-family: 'Fredoka', 'Comic Sans MS', cursive, sans-serif;
+        font-weight: 900;
+        font-size: 84px;
+        fill: #FFB7D5;
+        stroke: #FFB7D5;
+        stroke-width: 26px;
+        stroke-linejoin: round;
+        stroke-linecap: round;
+        letter-spacing: 6px;
+        animation: pulse 2.8s ease-in-out infinite;
+      }
+      .text-mid {
+        font-family: 'Fredoka', 'Comic Sans MS', cursive, sans-serif;
+        font-weight: 900;
+        font-size: 84px;
+        fill: #FF85B3;
+        stroke: #FF85B3;
+        stroke-width: 12px;
+        stroke-linejoin: round;
+        stroke-linecap: round;
+        letter-spacing: 6px;
+      }
+      .text-front {
+        font-family: 'Fredoka', 'Comic Sans MS', cursive, sans-serif;
+        font-weight: 900;
+        font-size: 84px;
+        fill: #FFFFFF;
+        letter-spacing: 6px;
+      }
+      .sparkle-1 { animation: sparkle 2s ease-in-out infinite; transform-origin: 65px 40px; }
+      .sparkle-2 { animation: sparkle 2.3s ease-in-out infinite 0.4s; transform-origin: 450px 115px; }
+      .sparkle-3 { animation: sparkle 1.8s ease-in-out infinite 0.8s; transform-origin: 460px 40px; }
+      .cute-decor { fill: #FFB7D5; stroke: #FFFFFF; stroke-width: 2px; }
+    </style>
   </defs>
-  <text x="180" y="58" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-size="48" font-weight="900" letter-spacing="8" fill="#000000" stroke="url(#xoxoRainbow)" stroke-width="3">✗♡✗♡</text>
+
+  <g class="container">
+    
+    <g class="cute-decor">
+      
+      <path d="M 65,65 C 45,55 25,65 15,80 C 25,85 35,85 45,80 C 40,95 45,105 55,110 C 55,100 50,90 65,85 Z" />
+      
+      <path d="M 455,65 C 475,55 495,65 505,80 C 495,85 485,85 475,80 C 480,95 475,105 465,110 C 465,100 470,90 455,85 Z" />
+      
+      <path d="M 125,45 C 117,35 110,48 118,52 C 110,56 117,68 125,60 C 133,68 140,56 132,52 C 140,48 133,35 125,45 Z" fill="#FF85B3" />
+      <circle cx="125" cy="52" r="3" fill="#FFFFFF" />
+      
+      <path d="M 335,45 C 327,35 320,48 328,52 C 320,56 327,68 335,60 C 343,68 350,56 342,52 C 350,48 343,35 335,45 Z" fill="#FF85B3" />
+      <circle cx="335" cy="52" r="3" fill="#FFFFFF" />
+    </g>
+
+    
+    <text x="260" y="112" text-anchor="middle" class="text-bg">✗♡✗♡</text>
+    <text x="260" y="112" text-anchor="middle" class="text-mid">✗♡✗♡</text>
+    <text x="260" y="112" text-anchor="middle" class="text-front">✗♡✗♡</text>
+
+    
+    <g class="sparkle-1">
+      <path d="M 65,40 Q 65,48 73,48 Q 65,48 65,56 Q 65,48 57,48 Q 65,48 65,40 Z" fill="#FF85B3" />
+    </g>
+    <g class="sparkle-2">
+      <path d="M 450,115 Q 450,123 458,123 Q 450,123 450,131 Q 450,123 442,123 Q 450,123 450,115 Z" fill="#FF85B3" />
+    </g>
+    <g class="sparkle-3">
+      <path d="M 460,40 Q 460,48 468,48 Q 460,48 460,56 Q 460,48 452,48 Q 460,48 460,40 Z" fill="#FFB7D5" />
+    </g>
+    
+    <path d="M 260,126 C 257,122 254,125 257,128 L 260,131 L 263,128 C 266,125 263,122 260,126 Z" fill="#FF85B3" />
+    <path d="M 260,34 C 257,30 254,33 257,36 L 260,39 L 263,36 C 266,33 263,30 260,34 Z" fill="#FF85B3" />
+  </g>
 </svg>
