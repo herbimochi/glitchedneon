@@ -1,12 +1,84 @@
-<svg viewBox="0 0 240 65" width="240" height="65" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 260 95" width="260" height="95" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="greenTealGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#39FF14" />
-      <stop offset="50%" stop-color="#00FFA3" />
-      <stop offset="100%" stop-color="#00F5D4" />
-    </linearGradient>
+    <style>
+      
+      @keyframes cuteFloat {
+        0%, 100% { transform: translateY(0px) rotate(0deg); }
+        50% { transform: translateY(-4px) rotate(-1deg); }
+      }
+      @keyframes pinkGlow {
+        0%, 100% { filter: drop-shadow(0 0 3px rgba(255, 183, 213, 0.55)); }
+        50% { filter: drop-shadow(0 0 7px rgba(255, 133, 179, 0.85)); }
+      }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.35; transform: scale(0.8); }
+        50% { opacity: 1; transform: scale(1.2); }
+      }
+      .kaomoji-wrap {
+        animation: cuteFloat 3.2s ease-in-out infinite, pinkGlow 2.8s ease-in-out infinite;
+        transform-origin: center;
+      }
+      .face-stroke {
+        font-family: 'Fredoka', 'Comic Sans MS', cursive, sans-serif;
+        font-size: 46px;
+        font-weight: 700;
+        fill: #FFB7D5;
+        stroke: #FFB7D5;
+        stroke-width: 14px;
+        stroke-linejoin: round;
+        stroke-linecap: round;
+        letter-spacing: 3px;
+      }
+      .face-inner {
+        font-family: 'Fredoka', 'Comic Sans MS', cursive, sans-serif;
+        font-size: 46px;
+        font-weight: 700;
+        fill: #FF85B3;
+        stroke: #FF85B3;
+        stroke-width: 6px;
+        stroke-linejoin: round;
+        stroke-linecap: round;
+        letter-spacing: 3px;
+      }
+      .face-text {
+        font-family: 'Fredoka', 'Comic Sans MS', cursive, sans-serif;
+        font-size: 46px;
+        font-weight: 700;
+        fill: #FFFFFF;
+        letter-spacing: 3px;
+      }
+      .sparkle-l {
+        animation: twinkle 2s ease-in-out infinite;
+        transform-origin: 36px 26px;
+      }
+      .sparkle-r {
+        animation: twinkle 2.4s ease-in-out infinite 0.6s;
+        transform-origin: 224px 68px;
+      }
+    </style>
   </defs>
-  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="url(#greenTealGrad)" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="38" font-weight="bold" letter-spacing="3">
-    &gt;⩊&lt;
-  </text>
+
+  <g class="kaomoji-wrap">
+    
+    <path d="M 130,14 C 123,7 117,16 123,19 C 117,22 123,31 130,24 C 137,31 143,22 137,19 C 143,16 137,7 130,14 Z" fill="#FF85B3" stroke="#FFFFFF" stroke-width="1.5" />
+    <circle cx="130" cy="19" r="2.2" fill="#FFFFFF" />
+
+    
+    <text x="130" y="58" dominant-baseline="middle" text-anchor="middle" class="face-stroke">&gt;⩊&lt;</text>
+    <text x="130" y="58" dominant-baseline="middle" text-anchor="middle" class="face-inner">&gt;⩊&lt;</text>
+    <text x="130" y="58" dominant-baseline="middle" text-anchor="middle" class="face-text">&gt;⩊&lt;</text>
+
+    
+    <ellipse cx="78" cy="66" rx="8" ry="4" fill="#FFB7D5" opacity="0.7" />
+    <ellipse cx="182" cy="66" rx="8" ry="4" fill="#FFB7D5" opacity="0.7" />
+
+    
+    <g class="sparkle-l">
+      <path d="M 36,18 Q 36,26 44,26 Q 36,26 36,34 Q 36,26 28,26 Q 36,26 36,18 Z" fill="#FF85B3" />
+    </g>
+    <g class="sparkle-r">
+      <path d="M 224,60 Q 224,67 231,67 Q 224,67 224,74 Q 224,67 217,67 Q 224,67 224,60 Z" fill="#FFB7D5" />
+    </g>
+    <path d="M 214,25 C 211,21 208,24 211,27 L 214,30 L 217,27 C 220,24 217,21 214,25 Z" fill="#FF85B3" />
+  </g>
 </svg>
